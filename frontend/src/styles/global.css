@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-800 font-sans antialiased;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-white rounded-xl shadow-sm border border-slate-200/80 p-6;
+  }
+  
+  .btn-primary {
+    @apply bg-fintech-orange-600 hover:bg-fintech-orange-700 text-white font-medium 
+           px-5 py-2.5 rounded-lg transition-colors duration-200 
+           focus:outline-none focus:ring-2 focus:ring-fintech-orange-500 focus:ring-offset-2;
+  }
+  
+  .btn-secondary {
+    @apply bg-fintech-orange-500 hover:bg-fintech-orange-600 text-white font-medium 
+           px-5 py-2.5 rounded-lg transition-colors duration-200 
+           focus:outline-none focus:ring-2 focus:ring-fintech-orange-400 focus:ring-offset-2;
+  }
+  
+  .input-field {
+    @apply w-full px-4 py-2.5 rounded-lg border border-slate-300 
+           focus:ring-2 focus:ring-fintech-orange-500 focus:border-fintech-orange-500 
+           outline-none transition-colors;
+  }
+}
